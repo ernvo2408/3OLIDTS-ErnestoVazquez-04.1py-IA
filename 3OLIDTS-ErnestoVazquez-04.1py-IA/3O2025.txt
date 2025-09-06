@@ -1,0 +1,7 @@
+Nombres: Ernesto
+Apellidos: Vazquez Ocaña
+Edad: 19 anos
+Estatura: 1.65
+Telefono: 968 106 6738
+Genero: Hombre
+
